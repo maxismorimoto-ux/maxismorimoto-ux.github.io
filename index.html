@@ -5,17 +5,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>おっさんデータ研究所｜京都生活圏の実測と試算</title>
 <style>
-body{font-family:"Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;max-width:44em;margin:2em auto;padding:0 1em;line-height:1.9;color:#222}
-h1{font-size:1.45em;line-height:1.55}
+body{font-family:"Hiragino Kaku Gothic ProN","Yu Gothic","Noto Sans JP",sans-serif;max-width:44em;margin:0 auto;padding:0 1em 2em;line-height:1.9;color:#222;background:#fff}
+header{display:flex;align-items:center;gap:1em;background:#f1f1f1;border-radius:0 0 12px 12px;padding:1.2em 1.2em .6em;margin:0 -1em 1.4em;overflow:hidden}
+header .ttl{flex:1 1 55%}
+header img{flex:0 1 45%;width:45%;height:11em;object-fit:cover;object-position:right center}
+h1{font-size:1.45em;line-height:1.55;margin:.2em 0}
+.lead{margin:.4em 0}
+.links{display:flex;flex-wrap:wrap;gap:.6em;margin:.8em 0 0;padding:0;list-style:none}
+.links a{display:inline-flex;align-items:center;gap:.45em;border:1.5px solid #0b5394;border-radius:999px;padding:.2em 1em .2em .7em;text-decoration:none;font-weight:700;background:#fff}
+.links img{display:block;width:auto}
+.links .ic-note{height:30px}
+.links .ic-yt{height:34px}
+.links .ic-x{height:20px;margin:5px 3px}
+.links a:hover,.links a:focus-visible{background:#e8f0f8;color:#0b5394}
 .card{border:1px solid #ccc;border-radius:8px;padding:1em 1.2em;margin:1.2em 0}
 .card h2{font-size:1.15em;margin:.2em 0 .4em}
 a{color:#0b5394}
 .note{color:#555;font-size:.92em}
+@media(max-width:560px){header{flex-direction:column;align-items:stretch;padding-bottom:0}header img{width:100%;height:9em}}
 </style>
 </head>
 <body>
+<header>
+<div class="ttl">
 <h1>おっさんデータ研究所<br>――京都生活圏の実測と試算</h1>
-<p>公的データを使って、京都のまちの姿を数字で確かめています。子育ての負担、転入・転出、交通事故。感覚で語られがちなことを、生成AIを用いてたどります。</p>
+<p class="lead">公的データを使って、京都のまちの姿を数字で確かめています。子育ての負担、転入・転出、交通事故、地震の避難。感覚で語られがちなことを、生成AIを用いてたどります。</p>
+<ul class="links">
+<li><a href="https://note.com/ossan_data_lab"><img class="ic-note" src="icon-note.svg" alt="" aria-hidden="true">note</a></li>
+<li><a href="https://www.youtube.com/@ossan_data_lab"><img class="ic-yt" src="icon-youtube.png" alt="" aria-hidden="true">YouTube</a></li>
+<li><a href="https://x.com/ossan_data_lab"><img class="ic-x" src="icon-x.svg" alt="" aria-hidden="true">X</a></li>
+</ul>
+</div>
+<img src="header-ossan.jpg" alt="パソコンに向かうおっさんの後ろ姿の線画">
+</header>
+
+<div class="card">
+<h2><a href="kyoto-evacuation-access.html">古い木造家屋が倒れたら、避難所まで辿りつけるのか</a></h2>
+<p>1980年以前の木造・土蔵造の建物がすべて倒れた場合を仮定し、避難所への道が断たれやすい場所を250 mのマスごとに色で示した地図です。京都市全体と11区をボタンで切り替えられ、歩いての避難と緊急車両、近くの避難所と広域避難場所も比べられます。いろんなデータから、おっさんデータ研究所が推測したものです。</p>
+</div>
 
 <div class="card">
 <h2><a href="osaka-simulator.html">大阪府43市町村 子育て負担シミュレーター（特別編）</a></h2>
@@ -44,5 +71,6 @@ a{color:#0b5394}
 
 <p class="note">いずれも個人による試算・分析です。用いたデータと前提は、各ページに明記しています。</p>
 <p class="note">2026.12.09　一部文言等を修正しました</p>
+<p class="note">2026.12.10　避難アクセスマップを追加しました</p>
 </body>
 </html>
