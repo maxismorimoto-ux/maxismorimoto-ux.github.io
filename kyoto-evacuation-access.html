@@ -27,13 +27,22 @@ header button{margin-left:auto;font:inherit;font-size:13px;padding:6px 10px;bord
 #modal{background:#fff;border-radius:14px;max-width:680px;max-height:88dvh;overflow:auto;padding:20px 22px;line-height:1.75;font-size:14px}
 #modal h2{font-size:18px;margin:0 0 8px}#modal h3{font-size:15px;margin:16px 0 4px}
 #modal ul{margin:4px 0;padding-left:1.3em}
+#modal .note{color:#555;font-size:.92em}
 #close{float:right;font:inherit;border:1px solid #666;background:#fff;border-radius:8px;padding:5px 12px;cursor:pointer}
 .leaflet-popup-content{font-size:13px;line-height:1.6}
-@media(max-width:640px){header h1{font-size:14px}.badge{display:none}#result{font-size:14px}
-#legend{right:8px;bottom:8px;font-size:11px;padding:6px 8px;max-width:190px}
-.seg button{padding:5px 7px;font-size:11px;white-space:nowrap}
-.controls{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
-#panel{padding:6px 10px 7px}#wardSel{margin-top:0;margin-bottom:2px}#sub{font-size:11px}}
+@media(max-width:640px){header{min-height:44px;padding:6px 8px;gap:6px}header h1{font-size:13px}.badge{display:none}
+header button{font-size:12px;padding:6px 8px}#result{font-size:13px}
+#legend{right:6px;bottom:24px;font-size:10px;padding:5px 7px;max-width:150px;line-height:1.45}
+.controls{flex-wrap:wrap;overflow:visible;gap:5px}
+.seg{flex-wrap:wrap}
+.seg button{padding:8px 8px;font-size:12px;white-space:nowrap;min-height:38px}
+#wardSel{width:100%;margin-top:2px;margin-bottom:0}
+#wardSel .seg{display:grid;grid-template-columns:repeat(4,1fr);width:100%;gap:1px;background:#bbb}
+#wardSel .seg button{border-left:0;background:#fff;padding:8px 2px}
+#wardSel .seg button[aria-pressed="true"]{background:#005aff}
+#panel{padding:6px 8px 8px;max-height:48dvh;overflow-y:auto}#sub{font-size:11px}
+.leaflet-bar a{width:40px;height:40px;line-height:40px;font-size:20px}
+#modalBack{padding:8px}#modal{padding:14px 16px;font-size:13px;max-height:92dvh}}
 </style></head><body>
 <div id="app">
 <header><h1>京都市 避難アクセス・ストレステスト</h1>
@@ -123,6 +132,7 @@ header button{margin-left:auto;font:inherit;font-size:13px;padding:6px 10px;bord
 人口：総務省統計局 令和2年国勢調査。背景地図：地理院タイル。
 表示範囲は区を中心とする矩形で、マスは250 mの四角形のまま描いています（区の境界では切り取っていません）。</p>
 <p>制作：おっさんデータ研究所（2026年12月8日）。</p>
+<p class="note">2026.12.10　スマホで区ボタンが選べるよう表示を改善しました</p>
 </div></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
